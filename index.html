@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>editfetch APT repository</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font-family:sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#1f2937}pre{background:#111827;color:#d1fae5;padding:14px;border-radius:8px;overflow-x:auto}</style></head><body><h1>editfetch</h1><p>APT repository created with RepoDesk</p><h2>Add this repository</h2><pre>sudo cp /home/mohamed/editfetch-repo/editfetch-archive-keyring.gpg /usr/share/keyrings/editfetch-archive-keyring.gpg
+echo &#x27;deb [signed-by=/usr/share/keyrings/editfetch-archive-keyring.gpg] file:///home/mohamed/editfetch-repo stable main&#x27; | sudo tee /etc/apt/sources.list.d/editfetch.list &gt; /dev/null
+sudo apt update
+sudo apt install editfetch</pre><h2>Packages</h2><p>editfetch</p></body></html>

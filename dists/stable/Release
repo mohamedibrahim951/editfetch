@@ -1,0 +1,16 @@
+Origin: editfetch
+Label: editfetch
+Suite: stable
+Codename: stable
+Date: Tue, 08 Dec 2026 13:19:51 GMT
+Architectures: amd64
+Components: main
+Description: APT repository created with RepoDesk
+MD5Sum:
+ e0738f1960d499dfc1882205d379f118 457 main/binary-amd64/Packages
+ 5428772dafab3a16502059bb517d5e46 323 main/binary-amd64/Packages.gz
+ db8e82b29a91908dfe1c9339b6b36baa 87 main/binary-amd64/Release
+SHA256:
+ b00e4126dc66eeb25a7419d0283db34fe81a3fa180fd3d1b4fb25da452d7314a 457 main/binary-amd64/Packages
+ b3802f761548e629d772956e0d175194b9e759fedfb7b3bd42a278684e2f92ea 323 main/binary-amd64/Packages.gz
+ d2b795055ec0bdd634eb5a5b08ee253e32e13b77cfa6804bfcced13b00428bfb 87 main/binary-amd64/Release

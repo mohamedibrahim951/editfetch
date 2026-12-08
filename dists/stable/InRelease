@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: editfetch
+Label: editfetch
+Suite: stable
+Codename: stable
+Date: Tue, 08 Dec 2026 13:19:51 GMT
+Architectures: amd64
+Components: main
+Description: APT repository created with RepoDesk
+MD5Sum:
+ e0738f1960d499dfc1882205d379f118 457 main/binary-amd64/Packages
+ 5428772dafab3a16502059bb517d5e46 323 main/binary-amd64/Packages.gz
+ db8e82b29a91908dfe1c9339b6b36baa 87 main/binary-amd64/Release
+SHA256:
+ b00e4126dc66eeb25a7419d0283db34fe81a3fa180fd3d1b4fb25da452d7314a 457 main/binary-amd64/Packages
+ b3802f761548e629d772956e0d175194b9e759fedfb7b3bd42a278684e2f92ea 323 main/binary-amd64/Packages.gz
+ d2b795055ec0bdd634eb5a5b08ee253e32e13b77cfa6804bfcced13b00428bfb 87 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEmGo9S2SU7RAjlKb9aHZSpZ9bv1EFAmsYA/cACgkQaHZSpZ9b
+v1HjbA//bliYJ7SlfAcaPRQyThRlUo2CX9oz8mqexmovKfKgqAFZzCRFNy6KWSyQ
+nURHnbeCXLwgcDCjSR7rayWMIeye2QGYIFnXWT52On3XacMjF37RaNXE/R6aQbaP
+QCF7yDj9DhJPE149HshMJ9cYTdGC5FYUDSrB57xSYE4HaaFehZciHVS8za6Z50m7
+r1s6SpUIhNW/gLTxWwHDK2WQYfpcrPCBB8eXcIucEnHrk1mx5LMBPKM6o6+wyopQ
+zhEVTa1t5DD6LNcqfmgBZSUOWEYeqZPJ5TLFDZAXlRdNSAJbT1GY3f33wNDhzXFF
+AUCDz31dQS4vOsF5vYx46WgVkGlZv+yTbPCsjNCbauJflrZzMjZW82BtIsQdF9Jx
+eBIcX2zUI6FR3RnXwOgyjIxZ6TaEwHq+bV//XXiQKAYKsEjYhaUZGN3PaRoY97iZ
+QqT5zaERt7AcKetHArOoNhodeyMvyINydjKZELT0Jcnl52CqzvnYZ6cvrTzKOUiM
+4EE86kJkRW+WUtvKjlZSULHLpf6mihjYGTY2GLzUebhqHkJ99Kd3A13emxq7v4u7
+0hcf1sox+pn9UgYvJn7w4j/qNyMyUV1hU6XUhvm8WrrAefTmBGnQnu9NxKoZN4NK
+uYiSPjVNmfz5Fn3Dfhwq3NlyYVaQpW+ga2QEX8BypBk9FanpWAg=
+=FwBf
+-----END PGP SIGNATURE-----

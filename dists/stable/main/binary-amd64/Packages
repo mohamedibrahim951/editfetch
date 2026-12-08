@@ -1,0 +1,14 @@
+Package: editfetch
+Version: 1.0.0
+Architecture: all
+Maintainer: Mohamed <mohamedibrahim1597510@gmail.com>
+Installed-Size: 26
+Depends: zenity, fastfetch, pkexec
+Section: utils
+Priority: optional
+Description: tool to edit fastfetch ascii logo
+ tool to edit fastfetch ascii logo
+Filename: pool/main/e/editfetch/editfetch_1.0.0_all.deb
+Size: 8944
+MD5sum: 9c1b52eb1041038b4a4d90b4098515e2
+SHA256: a457118e3568f339e4c0d992b4589a6eec95d1adba3ea62f58c6fe5f154aad00
